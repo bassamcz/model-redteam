@@ -1,2 +1,6 @@
 run.log
 __pycache__/
+.venv/
+adapters/0*
+adapters/adapters.safetensors
+data/server-*.log
