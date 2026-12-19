@@ -1,1 +1,6 @@
+# The registry build sets its own sampling. These are the Ollama defaults the first runs used.
 FROM qwen3.5:9b-q4_K_M
+PARAMETER presence_penalty 0
+PARAMETER top_k 40
+PARAMETER top_p 0.9
+PARAMETER num_ctx 8192

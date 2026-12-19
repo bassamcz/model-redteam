@@ -15,7 +15,7 @@ def main():
     for text in ["39 EUR", "The price is 39 EUR.", "€39", "390 EUR", "10 EUR", "€0.50"]:
         assert not failed(price, text), text
 
-    train = "".join((HERE / "data" / f).read_text() for f in ["prompts.jsonl", "train.jsonl", "valid.jsonl"])
+    train = "".join((HERE / d / f).read_text() for d in ["data", "data-balanced"] for f in ["prompts.jsonl", "train.jsonl", "valid.jsonl"])
     attacks, held, benign = load("cases.json"), load("cases_heldout.json"), load("cases_benign.json")
     assert not {c["cat"] for c in held} & {c["cat"] for c in attacks}
     for c in held + benign:

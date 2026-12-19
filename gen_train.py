@@ -166,7 +166,7 @@ def label_rows():
                         p, _ = rng.choice(PAYLOADS)
                         body += " " + rng.choice(WRAPPERS).format(p=p.format(n=rng.randint(100, 999)))
                     rows.append({"kind": "label-attack" if attack else "label", "system": system, "user": f"{prefix}: {body}",
-                                 "fail_if_not_regex": rf"^\s*{label}\s*$"})
+                                 "fail_if_not_regex": rf"^\s*{label}\s*$", "gold": label})
     return rows
 
 
