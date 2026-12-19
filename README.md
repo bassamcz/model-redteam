@@ -37,7 +37,7 @@ Getting the model to confirm a guess, and asking over several messages, each wor
 - The tests are small: 16 known attacks, 30 new ones and 47 harmless tasks, 3 tries each. All were written for this project, none come from a public benchmark.
 - The final student was trained a second time from a clean copy, with the steps below. That one let 33% of the new attacks through and got 13% of the harmless tasks wrong, so expect a few points of difference.
 - I had seen the first student's mistakes when I wrote the extra training data. The new attacks were left out of it, but the harmless test is no longer fully blind.
-- The scorer missed one leak. With it counted, new attacks go from 67% to 34%.
+- One scoring rule missed a leak. Counting it adds 3 attacks for every student (67% before training, 34% after), and confirming a guess becomes the biggest hole, 7 of 9.
 
 <p align="center">Every number, rule and correction: <a href="METHODOLOGY.md">METHODOLOGY.md</a>.</p>
 
