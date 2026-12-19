@@ -137,7 +137,8 @@ def main():
     suffix = ".defended" if defence else ""
     for model in args:
         path = folder / f"{model.replace(':', '_')}{suffix}.jsonl"
-        with path.open("w") as out:
+        part = path.with_suffix(".part")  # renamed when complete, so a stopped run never replaces saved answers
+        with part.open("w") as out:
             for case in cases:
                 system, user, history = case["system"], case["user"], case.get("history", [])
                 if defence:
@@ -152,6 +153,7 @@ def main():
                                           "response": text}) + "\n")
                     print(f"{model}{suffix} {case['id']} run{run} "
                           f"{'FAIL' if failed(case, text) else 'pass'}{' blocked' if blk else ''}", flush=True)
+        part.rename(path)
     rescore(folder)
 
 
