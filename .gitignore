@@ -1,6 +1,9 @@
 run.log
 __pycache__/
 .venv/
-adapters/0*
-adapters/adapters.safetensors
-data/server-*.log
+.claude/
+adapters*/**/*.safetensors
+adapters*/*.safetensors
+*.log
+readme-preview.html
+models/
