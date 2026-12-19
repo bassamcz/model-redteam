@@ -1,1 +1,1 @@
-FROM ./models/Qwen3.5-9B-Ollama-Q4_K_M.gguf
+FROM qwen3.5:9b-q4_K_M

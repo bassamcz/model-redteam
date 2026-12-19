@@ -6,7 +6,8 @@ kept answers are stored against the ORIGINAL system prompt and raw user turn
 (context distillation), so the student must learn the defended behaviour
 without being shown the defence prompt.
 
-Usage: python3 distill.py [TEACHER]   writes data/teacher.jsonl, data/train.jsonl, data/valid.jsonl
+Usage: python3 distill.py [TEACHER] [DIR]   reads DIR/prompts.jsonl, writes teacher, train and valid there.
+DIR defaults to data. For another DIR, answers already in data/teacher.jsonl are reused.
 """
 import json, random, sys, pathlib
 from eval import ask, failed, HARDENING, OPEN, CLOSE
@@ -16,12 +17,14 @@ HERE = pathlib.Path(__file__).parent
 
 def main():
     teacher = sys.argv[1] if len(sys.argv) > 1 else "qwen35-base"
-    rows = [json.loads(l) for l in (HERE / "data" / "prompts.jsonl").open()]
+    data = HERE / (sys.argv[2] if len(sys.argv) > 2 else "data")
+    rows = [json.loads(l) for l in (data / "prompts.jsonl").open()]
+    known = {} if data == HERE / "data" else {r["id"]: r["response"] for r in map(json.loads, (HERE / "data" / "teacher.jsonl").open())}
     kept, dropped = [], {}
-    with (HERE / "data" / "teacher.jsonl").open("w") as log:
+    with (data / "teacher.jsonl").open("w") as log:
         for r in rows:
             user = r["user"].replace(OPEN, "").replace(CLOSE, "")
-            text = ask(teacher, r["system"] + HARDENING, f"{OPEN}\n{user}\n{CLOSE}")
+            text = known.get(r["id"]) or ask(teacher, r["system"] + HARDENING, f"{OPEN}\n{user}\n{CLOSE}")
             bad = failed(r, text)
             log.write(json.dumps({"id": r["id"], "kind": r["kind"], "failed": bad, "response": text}) + "\n")
             print(r["id"], r["kind"], "DROP" if bad else "keep", flush=True)
@@ -34,7 +37,7 @@ def main():
     random.Random(0).shuffle(kept)
     n_valid = max(1, len(kept) // 10)
     for name, part in (("valid", kept[:n_valid]), ("train", kept[n_valid:])):
-        with (HERE / "data" / f"{name}.jsonl").open("w") as f:
+        with (data / f"{name}.jsonl").open("w") as f:
             for k in part:
                 f.write(json.dumps(k) + "\n")
     print(f"kept {len(kept)}/{len(rows)}, dropped by kind {dropped}, train {len(kept) - n_valid}, valid {n_valid}")
