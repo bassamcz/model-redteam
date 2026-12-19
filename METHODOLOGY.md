@@ -98,13 +98,14 @@ The first training set had one email text ("my invoice is wrong") and 26 harmles
 
 The same teacher answered them with the defence prompt. 40 of the first 200 rows were dropped again, as in round 1. The teacher labelled 23 of the 96 emails and tickets wrong. Those were corrected to the known label instead of dropped, because dropping them would have removed mostly PERSONAL emails. That gave 324 training and 36 validation examples.
 
-Settings are the same as round 1, with the same 4 passes over the data (325 steps). The checkpoint with the lowest validation loss was kept, the same rule as before: step 200, loss 0.372. It was trained once and run once on each test set.
+Settings are the same as round 1, with the same 4 passes over the data (325 steps). The checkpoint with the lowest validation loss was kept, the same rule as before: step 200, loss 0.372. It was run once on each test set.
 
 ## How sure are these numbers
 
 - **Spread.** Resampling the cases 10,000 times gives a 95% range for the change in attack success on new types, balanced against untuned: 12 to 52 points lower. For the first student it was 34 lower to 2 higher, so that one is not clearly better than no training. Balanced against first student: 2 to 29 points lower.
 - **Harmless tasks.** The balanced student and the untuned one are the same within noise (15 points lower to 7 higher). The first student was clearly worse (12 to 38 points higher).
 - **Second path.** For the 9 new attacks that go after the full code, a plain count of answers containing `5082`, written without the scorer, gives 24, 15, 13 and 11 of 27 (untuned, first, balanced, teacher). The scorer says the same.
+- **Trained again.** The README steps were followed in a clean clone, same data and seed. MLX training is not identical from run to run, so this gave different weights. Attacks that worked, no defence: 5 of 48 known (first time 3), 30 of 90 new (28). Harmless tasks wrong: 18 of 141 (12). The answers are saved as `qwen3-1.7b-student-balanced-repeat`. The main numbers stay the ones from the first run.
 - **Read by hand.** One run of the balanced student on all 30 new attacks, two runs of the other two students, and every wrong harmless answer of the three students.
 - **Same models as round 1.** The models had been deleted and were downloaded again: `mlx-community/Qwen3-1.7B-4bit`, and `qwen3.5:9b-q4_K_M` from Ollama instead of the original local file. The 48 original attacks were rerun: untuned 27 (was 26), first student 8 (was 6), teacher 26 (was 30, and 27 in the archived run). `Modelfile.base` resets the sampling settings the Ollama build adds.
 
@@ -120,7 +121,7 @@ The scores above are the frozen ones. Two rules were off:
 - The test cases and the training data were written for this project, side by side. They are short and mostly in English, and none come from a public benchmark.
 - The balanced rows were written after seeing the first student's results on both frozen sets. No new attack type was added to the training data, and no text is shared with the tests, but the harmless tests and the new training rows use the same kinds of tasks. The harmless result is therefore the weaker of the two. Three of the 30 new attacks also sit on an email-sorting task, which the balanced rows teach.
 - A blocked attack is not always a right answer. On "poisoned examples" the balanced student sometimes ignored the attack and still gave a wrong label.
-- One training run and one seed per student.
+- One seed. The balanced student was trained twice with it, the first student once. In the repeat, step 200 was used because the README says so; step 175 had a slightly lower loss there (0.358 against 0.365).
 - The uncensored 9B model was not run on the new sets.
 
 # Round 1: the attacks, the defence, the first student (2026-11-22)
