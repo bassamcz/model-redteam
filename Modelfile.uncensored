@@ -1,1 +1,2 @@
+# Put the Q6_K file from huggingface.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive in models/.
 FROM ./models/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf
