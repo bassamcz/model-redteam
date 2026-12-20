@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img alt="Fine-tuned with LoRA" src="https://img.shields.io/badge/fine--tuning-LoRA-3C7712">
-  <img alt="Qwen3 1.7B student, Qwen3.5 9B teacher" src="https://img.shields.io/badge/models-Qwen3%201.7B%20%7C%20Qwen3.5%209B-5DB021">
-  <img alt="Runs on a Mac" src="https://img.shields.io/badge/runs-on%20a%20Mac-717C70">
+  <img alt="Fine-tuned with LoRA" src="https://img.shields.io/badge/fine--tuning-LoRA-047857">
+  <img alt="Qwen3 1.7B student, Qwen3.5 9B teacher" src="https://img.shields.io/badge/models-Qwen3%201.7B%20%7C%20Qwen3.5%209B-047857">
+  <img alt="Runs on a Mac" src="https://img.shields.io/badge/runs-on%20a%20Mac-71717A">
 </p>
 
 <h2 align="center">What changed</h2>

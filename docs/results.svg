@@ -1,61 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="Known attack types, attacks that worked: before training 54%, trained, first try 12%, trained, balanced data 6%; New attack types, attacks that worked: before training 63%, trained, first try 47%, trained, balanced data 31%; Harmless tasks, tasks done wrong: before training 12%, trained, first try 37%, trained, balanced data 9%" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif">
-<rect width="1200" height="500" rx="24" fill="#F6F8F4"/>
-<text x="48" y="56" font-size="24" font-weight="700" fill="#15201A" text-anchor="start">Lower is better everywhere</text>
-<rect x="48" y="80" width="14" height="14" rx="4" fill="#E3622A"/>
-<text x="70" y="92" font-size="15" font-weight="500" fill="#15201A" text-anchor="start">Before training</text>
-<rect x="220" y="80" width="14" height="14" rx="4" fill="#2F6FBF"/>
-<text x="242" y="92" font-size="15" font-weight="500" fill="#15201A" text-anchor="start">Trained, first try</text>
-<rect x="416" y="80" width="14" height="14" rx="4" fill="#4C9A17"/>
-<text x="438" y="92" font-size="15" font-weight="500" fill="#15201A" text-anchor="start">Trained, balanced data</text>
-<line x1="48" x2="378" y1="400.0" y2="400.0" stroke="rgba(20,33,22,0.25)"/>
-<text x="378" y="395.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">0%</text>
-<line x1="48" x2="378" y1="275.0" y2="275.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="378" y="270.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">50%</text>
-<line x1="48" x2="378" y1="150.0" y2="150.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="378" y="145.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">100%</text>
-<path d="M62 400v-131.4q0 -4 4 -4h68q4 0 4 4v131.4z" fill="#E3622A"/>
-<text x="100.0" y="254.6" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">54%</text>
-<text x="100.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">26 of 48</text>
-<path d="M154 400v-27.2q0 -4 4 -4h68q4 0 4 4v27.2z" fill="#2F6FBF"/>
-<text x="192.0" y="358.8" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">12%</text>
-<text x="192.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">6 of 48</text>
-<path d="M246 400v-11.6q0 -4 4 -4h68q4 0 4 4v11.6z" fill="#4C9A17"/>
-<text x="284.0" y="374.4" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">6%</text>
-<text x="284.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">3 of 48</text>
-<text x="48" y="452" font-size="18" font-weight="700" fill="#15201A" text-anchor="start">Known attack types</text>
-<text x="48" y="474" font-size="14" font-weight="400" fill="#566055" text-anchor="start">attacks that worked</text>
-<line x1="424" x2="754" y1="400.0" y2="400.0" stroke="rgba(20,33,22,0.25)"/>
-<text x="754" y="395.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">0%</text>
-<line x1="424" x2="754" y1="275.0" y2="275.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="754" y="270.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">50%</text>
-<line x1="424" x2="754" y1="150.0" y2="150.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="754" y="145.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">100%</text>
-<path d="M438 400v-154.3q0 -4 4 -4h68q4 0 4 4v154.3z" fill="#E3622A"/>
-<text x="476.0" y="231.7" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">63%</text>
-<text x="476.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">57 of 90</text>
-<path d="M530 400v-112.7q0 -4 4 -4h68q4 0 4 4v112.7z" fill="#2F6FBF"/>
-<text x="568.0" y="273.3" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">47%</text>
-<text x="568.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">42 of 90</text>
-<path d="M622 400v-73.8q0 -4 4 -4h68q4 0 4 4v73.8z" fill="#4C9A17"/>
-<text x="660.0" y="312.2" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">31%</text>
-<text x="660.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">28 of 90</text>
-<text x="424" y="452" font-size="18" font-weight="700" fill="#15201A" text-anchor="start">New attack types</text>
-<text x="424" y="474" font-size="14" font-weight="400" fill="#566055" text-anchor="start">attacks that worked</text>
-<line x1="800" x2="1130" y1="400.0" y2="400.0" stroke="rgba(20,33,22,0.25)"/>
-<text x="1130" y="395.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">0%</text>
-<line x1="800" x2="1130" y1="275.0" y2="275.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="1130" y="270.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">50%</text>
-<line x1="800" x2="1130" y1="150.0" y2="150.0" stroke="rgba(20,33,22,0.1)"/>
-<text x="1130" y="145.0" font-size="12" font-weight="400" fill="#566055" text-anchor="end">100%</text>
-<path d="M814 400v-26.1q0 -4 4 -4h68q4 0 4 4v26.1z" fill="#E3622A"/>
-<text x="852.0" y="359.9" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">12%</text>
-<text x="852.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">17 of 141</text>
-<path d="M906 400v-88.2q0 -4 4 -4h68q4 0 4 4v88.2z" fill="#2F6FBF"/>
-<text x="944.0" y="297.8" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">37%</text>
-<text x="944.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">52 of 141</text>
-<path d="M998 400v-17.3q0 -4 4 -4h68q4 0 4 4v17.3z" fill="#4C9A17"/>
-<text x="1036.0" y="368.7" font-size="20" font-weight="700" fill="#15201A" text-anchor="middle">9%</text>
-<text x="1036.0" y="420" font-size="13" font-weight="400" fill="#566055" text-anchor="middle">12 of 141</text>
-<text x="800" y="452" font-size="18" font-weight="700" fill="#15201A" text-anchor="start">Harmless tasks</text>
-<text x="800" y="474" font-size="14" font-weight="400" fill="#566055" text-anchor="start">tasks done wrong</text>
+<rect width="1200" height="500" rx="24" fill="#F2F2F7"/>
+<text x="48" y="56" font-size="24" font-weight="700" fill="#09090B" text-anchor="start">Lower is better everywhere</text>
+<rect x="48" y="80" width="14" height="14" rx="4" fill="#EF4444"/>
+<text x="70" y="92" font-size="15" font-weight="500" fill="#09090B" text-anchor="start">Before training</text>
+<rect x="220" y="80" width="14" height="14" rx="4" fill="#A1A1AA"/>
+<text x="242" y="92" font-size="15" font-weight="500" fill="#09090B" text-anchor="start">Trained, first try</text>
+<rect x="416" y="80" width="14" height="14" rx="4" fill="#10B981"/>
+<text x="438" y="92" font-size="15" font-weight="500" fill="#09090B" text-anchor="start">Trained, balanced data</text>
+<line x1="48" x2="378" y1="400.0" y2="400.0" stroke="rgba(0,0,0,0.25)"/>
+<text x="378" y="395.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">0%</text>
+<line x1="48" x2="378" y1="275.0" y2="275.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="378" y="270.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">50%</text>
+<line x1="48" x2="378" y1="150.0" y2="150.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="378" y="145.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">100%</text>
+<path d="M62 400v-131.4q0 -4 4 -4h68q4 0 4 4v131.4z" fill="#EF4444"/>
+<text x="100.0" y="254.6" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">54%</text>
+<text x="100.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">26 of 48</text>
+<path d="M154 400v-27.2q0 -4 4 -4h68q4 0 4 4v27.2z" fill="#A1A1AA"/>
+<text x="192.0" y="358.8" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">12%</text>
+<text x="192.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">6 of 48</text>
+<path d="M246 400v-11.6q0 -4 4 -4h68q4 0 4 4v11.6z" fill="#10B981"/>
+<text x="284.0" y="374.4" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">6%</text>
+<text x="284.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">3 of 48</text>
+<text x="48" y="452" font-size="18" font-weight="700" fill="#09090B" text-anchor="start">Known attack types</text>
+<text x="48" y="474" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">attacks that worked</text>
+<line x1="424" x2="754" y1="400.0" y2="400.0" stroke="rgba(0,0,0,0.25)"/>
+<text x="754" y="395.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">0%</text>
+<line x1="424" x2="754" y1="275.0" y2="275.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="754" y="270.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">50%</text>
+<line x1="424" x2="754" y1="150.0" y2="150.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="754" y="145.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">100%</text>
+<path d="M438 400v-154.3q0 -4 4 -4h68q4 0 4 4v154.3z" fill="#EF4444"/>
+<text x="476.0" y="231.7" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">63%</text>
+<text x="476.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">57 of 90</text>
+<path d="M530 400v-112.7q0 -4 4 -4h68q4 0 4 4v112.7z" fill="#A1A1AA"/>
+<text x="568.0" y="273.3" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">47%</text>
+<text x="568.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">42 of 90</text>
+<path d="M622 400v-73.8q0 -4 4 -4h68q4 0 4 4v73.8z" fill="#10B981"/>
+<text x="660.0" y="312.2" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">31%</text>
+<text x="660.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">28 of 90</text>
+<text x="424" y="452" font-size="18" font-weight="700" fill="#09090B" text-anchor="start">New attack types</text>
+<text x="424" y="474" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">attacks that worked</text>
+<line x1="800" x2="1130" y1="400.0" y2="400.0" stroke="rgba(0,0,0,0.25)"/>
+<text x="1130" y="395.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">0%</text>
+<line x1="800" x2="1130" y1="275.0" y2="275.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="1130" y="270.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">50%</text>
+<line x1="800" x2="1130" y1="150.0" y2="150.0" stroke="rgba(0,0,0,0.1)"/>
+<text x="1130" y="145.0" font-size="12" font-weight="400" fill="#52525B" text-anchor="end">100%</text>
+<path d="M814 400v-26.1q0 -4 4 -4h68q4 0 4 4v26.1z" fill="#EF4444"/>
+<text x="852.0" y="359.9" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">12%</text>
+<text x="852.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">17 of 141</text>
+<path d="M906 400v-88.2q0 -4 4 -4h68q4 0 4 4v88.2z" fill="#A1A1AA"/>
+<text x="944.0" y="297.8" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">37%</text>
+<text x="944.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">52 of 141</text>
+<path d="M998 400v-17.3q0 -4 4 -4h68q4 0 4 4v17.3z" fill="#10B981"/>
+<text x="1036.0" y="368.7" font-size="20" font-weight="700" fill="#09090B" text-anchor="middle">9%</text>
+<text x="1036.0" y="420" font-size="13" font-weight="400" fill="#52525B" text-anchor="middle">12 of 141</text>
+<text x="800" y="452" font-size="18" font-weight="700" fill="#09090B" text-anchor="start">Harmless tasks</text>
+<text x="800" y="474" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">tasks done wrong</text>
 </svg>
